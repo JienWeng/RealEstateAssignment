@@ -1,0 +1,5 @@
+Client:|Jidan2|Lai Jien Weng|153|12:00PM-12:30PM|2023-08-10
+Client:|Abu|Alice Johnson|175|09:00AM-09:30AM|2023-08-10
+Client:|Alice|Lai Jien Weng|6|12:30PM-01:00PM|2023-08-19
+Client:|Lily|John Doe|10|04:00PM-04:30PM|2023-08-19
+Client:|Smith|Alice Johnson|138|01:00PM-01:30PM|2023-08-24

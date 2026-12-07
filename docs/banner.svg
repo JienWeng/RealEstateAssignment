@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Real Estate Booking System">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16243b"/></linearGradient>
+<clipPath id="c"><rect width="1280" height="320" rx="18"/></clipPath><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern></defs>
+<rect width="1280" height="320" rx="18" fill="url(#g)"/><rect width="1280" height="320" rx="18" fill="url(#d)"/>
+<rect x="56" y="58" width="6" height="96" rx="3" fill="#f59e0b"/>
+<g clip-path="url(#c)"><circle cx="1150" cy="70" r="140" fill="#f59e0b" fill-opacity="0.07"/><circle cx="1210" cy="250" r="90" fill="#f59e0b" fill-opacity="0.05"/></g>
+<text x="84" y="82" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#f59e0b">COURSEWORK · JAVA OOP</text>
+<text x="84" y="134" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc">Real Estate Booking System</text>
+<text x="84" y="178" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">A console and Swing app for agents and clients to register properties, book</text>
+<text x="84" y="208" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">viewing slots and manage bookings</text>
+<rect x="84" y="240" width="72" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="102" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Java</text>
+<rect x="168" y="240" width="81" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="186" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Swing</text>
+<rect x="261" y="240" width="63" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="279" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">OOP</text>
+<rect x="336" y="240" width="144" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="354" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">File storage</text>
+<rect x="492" y="240" width="72" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="510" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">2023</text>
+</svg>
